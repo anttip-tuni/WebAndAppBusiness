@@ -1,0 +1,45 @@
+/*
+Theme Name: Antti's first wordpress theme
+Theme URI: https://www.mythemesellingwebsite.com/antti
+Author: Antti Perälä
+Author URI: https://www.anttiperala.com
+Description: A very very minimalistic WordPress theme
+Requires at least: 5.0
+Requires PHP: 7.2
+License: GNU General Public License v2 or later
+Text domain: anttistheme
+Tags: minimalistic, simple, barebones 
+
+
+*/
+
+
+ #gridContainer{
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            grid-template-rows: 1fr 5fr 1fr;
+            min-height: 95vh;
+            gap: 0.5rem;
+        }
+
+
+
+        #gridContainer > * {
+            background-color: coral;
+        }
+
+        header {
+            grid-column: span 12;
+        }
+
+        main {
+            grid-column: span 9;
+        }
+
+        aside {
+            grid-column: span 3;
+        }
+
+        footer {
+            grid-column: span 12;
+        }
