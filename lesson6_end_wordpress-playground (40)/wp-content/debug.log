@@ -1,0 +1,18 @@
+[14-Apr-2026 08:30:24 UTC] PHP Warning:  require(/wordpress/wp-includes/pomo/mo.php): Failed to open stream: No such file or directory in /wordpress/wp-settings.php on line 2
+[14-Apr-2026 08:30:24 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/wordpress/wp-includes/pomo/mo.php' (include_path='.:') in /wordpress/wp-settings.php:2
+Stack trace:
+#0 /wordpress/wp-config.php(102): require_once()
+#1 /wordpress/wp-load.php(2): require_once('/wordpress/wp-c...')
+#2 /wordpress/wp-blog-header.php(2): require_once('/wordpress/wp-l...')
+#3 /wordpress/index.php(2): require('/wordpress/wp-b...')
+#4 {main}
+  thrown in /wordpress/wp-settings.php on line 2
+[14-Apr-2026 08:30:24 UTC] PHP Warning:  require_once(/wordpress/wp-includes/pomo/mo.php): Failed to open stream: No such file or directory in /wordpress/wp-includes/load.php on line 2
+[14-Apr-2026 08:30:24 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/wordpress/wp-includes/pomo/mo.php' (include_path='.:') in /wordpress/wp-includes/load.php:2
+Stack trace:
+#0 /wordpress/wp-includes/class-wp-fatal-error-handler.php(3): wp_load_translations_early()
+#1 /wordpress/wp-includes/class-wp-fatal-error-handler.php(3): WP_Fatal_Error_Handler->display_default_error_template(Array, false)
+#2 /wordpress/wp-includes/class-wp-fatal-error-handler.php(3): WP_Fatal_Error_Handler->display_error_template(Array, false)
+#3 [internal function]: WP_Fatal_Error_Handler->handle()
+#4 {main}
+  thrown in /wordpress/wp-includes/load.php on line 2

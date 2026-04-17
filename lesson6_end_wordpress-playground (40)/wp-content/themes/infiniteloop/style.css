@@ -1,0 +1,89 @@
+/*
+Theme Name: Infinite Loop
+Theme URI: https://wordpress.org/themes/twentytwentyfive/
+Author: the WordPress team
+Author URI: https://wordpress.org
+Description: TemplateMo Infinite Loop template Wordpress Theme
+Requires at least: 6.7
+Tested up to: 6.9
+Requires PHP: 7.2
+Version: 1.4
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: infiniteloop
+Tags: simple, large header image
+*/
+
+@import url("https://fonts.googleapis.com/css?family=Raleway:100,300,400,500,700,900");
+
+html, body {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Raleway", sans-serif;
+}
+
+
+#wrapper {
+    position: relative;
+}
+
+header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    color: white;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+header a {
+    color: white;
+    text-decoration: none;
+}
+
+header ul {
+list-style-type: none;
+display: flex;
+gap: 2rem;
+}
+
+.heroimage {
+    min-height: 30vh;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+#indexhero {
+    min-height: 95vh;
+}
+
+.herotext {
+    position: absolute;
+    top: 400px;
+    left: 0;
+    right: 0;
+    text-align: center;
+    color: white;
+}
+
+#index .half-width {
+    width: 40%;
+    margin: 2rem;
+}
+
+.content {
+    padding: 2rem;
+}
+
+.testimonials .wp-block-column.is-layout-flow.wp-block-column-is-layout-flow {
+    padding: 4rem;
+}
+
+.testimonials {
+    background-attachment: fixed;
+}
